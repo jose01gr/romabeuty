@@ -1,0 +1,5 @@
+mysql
+mysql_data
+*.pyc
+__pycache__
+*.pyo

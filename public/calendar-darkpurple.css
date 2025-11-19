@@ -1,0 +1,19 @@
+/*
+  Custom FullCalendar day number color for dark purple theme
+  This file overrides the default day number color in FullCalendar's dayGrid view.
+*/
+:root {
+  --fc-darkpurple: #6d2080;
+}
+
+
+:root .fc .fc-daygrid-day-number {
+  color: var(--fc-darkpurple) !important;
+}
+
+/* Días de la semana (Lun, Mar, etc) y títulos */
+:root .fc .fc-col-header-cell-cushion,
+:root .fc .fc-toolbar-title,
+:root .fc .fc-daygrid-day-top {
+  color: var(--fc-darkpurple) !important;
+}
